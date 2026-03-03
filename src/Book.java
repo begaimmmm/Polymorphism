@@ -1,0 +1,13 @@
+public class Book {
+    String title;
+    String author;
+
+    Book(String title, String author) {
+        this.title  = title;
+        this.author = author;
+    }
+
+    void getFormat() {
+        System.out.println("Generic book format");
+    }
+}
